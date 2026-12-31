@@ -1,0 +1,10 @@
+21:11:07 **** Incremental Build of configuration Debug for project 001_interrupt ****
+make -j8 all 
+arm-none-eabi-size  001_interrupt.elf 
+   text	   data	    bss	    dec	    hex	filename
+    792	      0	   1568	   2360	    938	001_interrupt.elf
+Finished building: default.size.stdout
+ 
+
+21:11:08 Build Finished. 0 errors, 0 warnings. (took 302ms)
+
