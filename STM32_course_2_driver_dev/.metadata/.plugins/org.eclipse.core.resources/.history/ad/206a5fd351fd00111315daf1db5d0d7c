@@ -1,0 +1,16 @@
+/*
+ * uart.h
+ *
+ *  Created on: Dec 21, 2026
+ *      Author: balac
+ */
+
+#ifndef UART_H_
+#define UART_H_
+
+#include <stm32f446xx.h>
+
+void uart_tx_init(void);
+void write_sentence(char sentence[30]);
+
+#endif /* UART_H_ */

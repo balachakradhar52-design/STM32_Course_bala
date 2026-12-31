@@ -1,0 +1,11 @@
+
+#include <stm32f446xx.h>
+
+#define UART_CLK_EN				(1U<<17)
+#define GPIO_A_CLOCK_ENABLE 	(1U<<0)
+int main(void)
+{
+
+
+    return 0;
+}

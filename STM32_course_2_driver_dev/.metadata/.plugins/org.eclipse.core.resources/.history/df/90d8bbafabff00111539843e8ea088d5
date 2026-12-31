@@ -1,0 +1,13 @@
+#include <stm32f446xx.h>
+
+int main()
+{
+	//Enable clock access to timer module
+
+
+	//set timer prescalar
+
+	//set auto-reload value
+
+	//enable timer
+}

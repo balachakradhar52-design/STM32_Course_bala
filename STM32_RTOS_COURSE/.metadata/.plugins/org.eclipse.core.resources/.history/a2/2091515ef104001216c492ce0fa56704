@@ -1,0 +1,17 @@
+
+#include "main.h"
+#include "FreeRTOS.h"
+
+#include "uart.h"
+
+#include <stdio.h>
+
+uint32_t recieved_ip;
+
+int main(void)
+{
+	uart_rx_tx_init();
+	recieved_ip = uart2_read();
+
+}
+

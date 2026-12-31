@@ -1,0 +1,12 @@
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/arch=x86_64
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/name=Local
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/os=win32
+configDescList=org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:1_Task_creation (1),org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:2_Task_creation_in_runtime,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:2_Task_creation_in_runtime (1),org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:2_Task_priority_change_in_runtime,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:3_Task_priority_get,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:4_Task_suspesion,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:5_Task_resume,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:7_queue_with_different_priorities,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:9_resource_sharing_with_semaphore_Mutex,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:10_resource_sharing_without_semaphore_Mutex,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:8_semaphore_usage,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:9_semaphore_Mutex,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:11_software_timers,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:uart_input_from_terminal,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:12_uart_input_handling_without_interrupts,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:1_Task_creation (2),org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:1_Task_creation,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:6_Task_delay,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:7_queue_intro,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:13_uart_input_handling_with_interrupts
+eclipse.preferences.version=1
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:10_resource_sharing_without_semaphore_Mutex/activeLaunchMode=debug
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:10_resource_sharing_without_semaphore_Mutex/activeLaunchTarget=null\:---
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:1_Task_creation\ (1)/activeLaunchMode=run
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:1_Task_creation/activeLaunchMode=debug
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:1_Task_creation/activeLaunchTarget=null\:---
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:7_queue_intro/activeLaunchMode=debug
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:9_semaphore_Mutex/activeLaunchMode=debug

@@ -1,0 +1,11 @@
+
+#include <stm32f446xx.h>
+
+#define UART_CLK_EN				(1U<<17)
+
+int main(void)
+{
+
+
+    return 0;
+}

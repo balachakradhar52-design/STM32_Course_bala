@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<item key="replaceBarOpen" value="false"/>
+	<list key="searchhistory">
+		<item value="NVIC_Type"/>
+		<item value="NVIC"/>
+		<item value="USART2_IRQHandler"/>
+		<item value="uart"/>
+		<item value="USART_TypeDef"/>
+		<item value="_TO"/>
+		<item value="semaphore_mutex"/>
+		<item value="adc_get_data"/>
+		<item value="start_conversion"/>
+		<item value="_write"/>
+		<item value="prio"/>
+		<item value="#define "/>
+		<item value="TaskHandle_t"/>
+		<item value="define TaskHandle_t"/>
+		<item value="xTaskCreate"/>
+	</list>
+</section>

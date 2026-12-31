@@ -1,0 +1,2 @@
+../Src/tim.c:3:6:tim2_1hz_init	4	static
+../Src/tim.c:26:6:tim2_1sec_delay	4	static

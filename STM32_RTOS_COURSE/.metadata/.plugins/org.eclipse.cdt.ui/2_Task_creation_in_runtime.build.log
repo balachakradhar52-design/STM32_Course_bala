@@ -1,0 +1,10 @@
+15:27:06 **** Incremental Build of configuration Debug for project 2_Task_creation_in_runtime ****
+make -j8 all 
+arm-none-eabi-size  2_Task_creation_in_runtime.elf 
+   text	   data	    bss	    dec	    hex	filename
+  13040	      8	  20416	  33464	   82b8	2_Task_creation_in_runtime.elf
+Finished building: default.size.stdout
+ 
+
+15:27:07 Build Finished. 0 errors, 0 warnings. (took 967ms)
+

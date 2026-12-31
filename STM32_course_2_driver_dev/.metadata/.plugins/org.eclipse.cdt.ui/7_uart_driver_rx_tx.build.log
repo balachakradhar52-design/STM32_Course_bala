@@ -1,0 +1,10 @@
+20:39:20 **** Incremental Build of configuration Debug for project 7_uart_driver_rx_tx ****
+make -j8 all 
+arm-none-eabi-size  7_uart_driver_rx_tx.elf 
+   text	   data	    bss	    dec	    hex	filename
+   1108	      0	   1568	   2676	    a74	7_uart_driver_rx_tx.elf
+Finished building: default.size.stdout
+ 
+
+20:39:20 Build Finished. 0 errors, 0 warnings. (took 353ms)
+

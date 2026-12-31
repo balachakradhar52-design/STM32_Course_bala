@@ -1,0 +1,12 @@
+#include "uart.h"
+
+int main(void)
+{
+	uart_rx_tx_init();
+	while(1)
+	{
+		uart2_read();
+	}
+
+    return 0;
+}

@@ -1,0 +1,10 @@
+16:35:41 **** Incremental Build of configuration Debug for project 5_Task_resume ****
+make -j8 all 
+arm-none-eabi-size  5_Task_resume.elf 
+   text	   data	    bss	    dec	    hex	filename
+  13232	      8	  20424	  33664	   8380	5_Task_resume.elf
+Finished building: default.size.stdout
+ 
+
+16:35:41 Build Finished. 0 errors, 0 warnings. (took 642ms)
+

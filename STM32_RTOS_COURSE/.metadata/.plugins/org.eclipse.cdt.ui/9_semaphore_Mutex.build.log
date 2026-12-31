@@ -1,0 +1,10 @@
+18:36:29 **** Incremental Build of configuration Debug for project 9_semaphore_Mutex ****
+make -j8 all 
+arm-none-eabi-size  9_semaphore_Mutex.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18624	    100	  20756	  39480	   9a38	9_semaphore_Mutex.elf
+Finished building: default.size.stdout
+ 
+
+18:36:29 Build Finished. 0 errors, 0 warnings. (took 634ms)
+

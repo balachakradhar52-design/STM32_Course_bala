@@ -1,0 +1,17 @@
+#include "uart.h"
+
+int main(void)
+{
+	char key;
+	uart_rx_tx_init();
+	while(1)
+	{
+		key = uart2_read();
+		if(key=='1')
+		{
+
+		}
+	}
+
+    return 0;
+}

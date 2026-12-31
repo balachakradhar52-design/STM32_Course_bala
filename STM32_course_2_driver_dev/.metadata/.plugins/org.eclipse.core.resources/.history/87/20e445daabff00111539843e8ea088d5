@@ -1,0 +1,15 @@
+#include <stm32f446xx.h>
+
+int main()
+{
+	//Enable clock access to timer module
+	RCC->APB1ENR |= (1U<<0);
+
+	//set timer prescalar
+	TIM2->PSC |= 1600-1;
+
+	//set auto-reload value
+	TIM2->ARR |= 10000-1;
+
+	//enable timer
+}

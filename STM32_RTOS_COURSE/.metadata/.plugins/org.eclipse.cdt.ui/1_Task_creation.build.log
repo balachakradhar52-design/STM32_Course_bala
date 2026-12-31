@@ -1,0 +1,33 @@
+14:56:56 **** Incremental Build of configuration Debug for project 1_Task_creation ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:17:9: warning: implicit declaration of function 'xTaskCreate' [-Wimplicit-function-declaration]
+   17 |         xTaskCreate(vBlueLedControllerTask,
+      |         ^~~~~~~~~~~
+../Core/Src/main.c:38:9: warning: implicit declaration of function 'vTaskStartScheduler'; did you mean 'xPortStartScheduler'? [-Wimplicit-function-declaration]
+   38 |         vTaskStartScheduler();
+      |         ^~~~~~~~~~~~~~~~~~~
+      |         xPortStartScheduler
+../Core/Src/main.c:42:19: warning: 'write_sentence' accessing 30 bytes in a region of size 8 [-Wstringop-overflow=]
+   42 |                   write_sentence("Main \n\r");
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:42:19: note: referencing argument 1 of type 'char[30]'
+In file included from ../Core/Src/main.c:5:
+../Core/Inc/uart.h:15:6: note: in a call to function 'write_sentence'
+   15 | void write_sentence(char sentence[30]);
+      |      ^~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "1_Task_creation.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\STM32_course\STM32_RTOS_COURSE\1_Task_creation\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="1_Task_creation.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 1_Task_creation.elf
+ 
+arm-none-eabi-size  1_Task_creation.elf 
+arm-none-eabi-objdump -h -S 1_Task_creation.elf  > "1_Task_creation.list"
+   text	   data	    bss	    dec	    hex	filename
+  12576	      8	  20416	  33000	   80e8	1_Task_creation.elf
+Finished building: default.size.stdout
+ 
+Finished building: 1_Task_creation.list
+ 
+
+14:56:59 Build Finished. 0 errors, 3 warnings. (took 2s.639ms)
+

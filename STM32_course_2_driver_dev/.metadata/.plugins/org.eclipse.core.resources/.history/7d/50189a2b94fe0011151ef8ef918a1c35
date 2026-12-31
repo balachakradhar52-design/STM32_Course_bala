@@ -1,0 +1,49 @@
+/*
+ * adc.c
+ *
+ *  Created on: Dec 23, 2026
+ *      Author: balac
+ */
+#include <stm32f446xx.h>
+
+#define ADC3_RCC_EN				(1U<<10)
+#define GPIOF_RCC_EN			(1U<<5)
+
+
+void adc3_init(void)
+{
+	/******** Configure ADC GPIO pin **********/
+	/*Enable clock access to GPIOF*/
+	RCC->AHB1ENR |= GPIOF_RCC_EN;
+	//Set GPIOF pin 6 as analog mode
+	GPIOF->MODER |= (3U<<12);
+
+	/********** Configure the ADC Module ********/
+	//Enable clock for ADC3
+	RCC->APB2ENR |= ADC3_RCC_EN;
+
+	//Set ADC commom parameters - clk, src and prescalar
+	ADC123_COMMON->CCR  &= ~(3U<<16);
+
+	//Set ADC External Trigger Enable ENE, which means the ADC trigger is done by software here
+	ADC3->CR2 &= ~(3U<<28); //This is the default option and should work even if it is commented
+
+	//Set conversion to continous or single
+	//set sequence length
+	//set the sequence order
+
+}
+
+void activate_adc(void)
+{
+	//Enable ADC internal voltage regulator
+
+	//Enable ADC Module
+}
+
+uint32_t adc_get_data(void)
+{
+	//Read converted data
+}
+
+

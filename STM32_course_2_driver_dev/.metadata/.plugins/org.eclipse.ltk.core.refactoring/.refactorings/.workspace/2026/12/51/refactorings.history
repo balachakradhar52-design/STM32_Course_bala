@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;2_gpio_output&apos; to &apos;2_gpio_output_using_inbuilt_header_file&apos;" description="Rename resource &apos;2_gpio_output&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/2_gpio_output" name="2_gpio_output_using_inbuilt_header_file" stamp="1797684426103" updateReferences="true"/>
+</session>

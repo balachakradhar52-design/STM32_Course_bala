@@ -1,0 +1,81 @@
+#include "stdio.h"
+
+#include "main.h"
+#include "FreeRTOS.h"
+#include "semphr.h"
+
+#include "uart.h"
+#include "adc.h"
+#include "gpio_input.h"
+
+void vAnalogInputTask(void *pvParameters);
+void vDigitalInputTask(void *pvParameters);
+
+uint32_t Analog_PROFILER, Digital_PROFILER;
+
+SemaphoreHandle_t semaphore_mutex;
+
+int main(void)
+{
+	uart_rx_tx_init();
+	xTaskCreate(vAnalogInputTask,
+				  "Analog Input Task",
+				  100,
+				  NULL,
+				  1,
+				  NULL);
+
+	xTaskCreate(vDigitalInputTask,
+					  "Digital Input Task",
+					  100,
+					  NULL,
+					  1,
+					  NULL);
+
+	semaphore_mutex = xSemaphoreCreateMutex();
+
+	vTaskStartScheduler();
+
+}
+
+
+void vAnalogInputTask(void *pvParameters)
+{
+	xSemaphoreGive(semaphore_mutex);
+
+	uint32_t analog_input;
+	adc_init();
+	start_conversion();
+
+	while(1)
+	{
+		xSemaphoreTake(semaphore_mutex, portMAX_DELAY);
+
+		Analog_PROFILER++;
+		analog_input = adc_get_data();
+
+		printf("Analog Input is - %ld \n", analog_input);
+		xSemaphoreGive(semaphore_mutex);
+	}
+
+}
+
+void vDigitalInputTask(void *pvParameters)
+{
+	uint32_t btn_state;
+	gpio_input_button_init();
+	while(1)
+	{
+		xSemaphoreTake(semaphore_mutex, portMAX_DELAY);
+
+		Digital_PROFILER++;
+		btn_state = check_button_pressed_and_control_led();
+
+		printf("Digital Input is - %ld \n", btn_state);
+
+		xSemaphoreGive(semaphore_mutex);
+
+	}
+
+}
+

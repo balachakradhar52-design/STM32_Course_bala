@@ -1,0 +1,28 @@
+/*
+ * exti.c
+ *
+ *  Created on: Dec 24, 2026
+ *      Author: balac
+ */
+
+
+#include <stm32f446xx.h>
+
+
+void pc13_exti_init(void)
+{
+	//Enable clock access to PORTC
+	RCC->APB2ENR |= (1U<<14);
+
+	//Enable clock access to SYSCFG
+
+	//Set PC13 as input pin
+
+	//Clear port selection for EXTI13
+
+	//unmask EXTI13
+
+	//Select falling edge trigger
+
+	//Enable EXTI13 in NVIC
+}

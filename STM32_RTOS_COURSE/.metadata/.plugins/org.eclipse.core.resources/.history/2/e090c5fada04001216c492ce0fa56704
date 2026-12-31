@@ -1,0 +1,41 @@
+#include "stdio.h"
+
+#include "main.h"
+#include "FreeRTOS.h"
+#include "timers.h"
+
+#include "uart.h"
+
+uint32_t Analog_PROFILER, Digital_PROFILER;
+uint32_t analog_input, btn_state;
+
+SemaphoreHandle_t semaphore_binary;
+
+TickType_t delay_ticks=5;
+
+int main(void)
+{
+	uart_rx_tx_init();
+	xTaskCreate(vAnalogInputTask,
+				  "Analog Input Task",
+				  100,
+				  NULL,
+				  1,
+				  NULL);
+
+	xTaskCreate(vDigitalInputTask,
+					  "Digital Input Task",
+					  100,
+					  NULL,
+					  1,
+					  NULL);
+
+	semaphore_binary = xSemaphoreCreateBinary();
+
+	vTaskStartScheduler();
+
+}
+
+
+
+

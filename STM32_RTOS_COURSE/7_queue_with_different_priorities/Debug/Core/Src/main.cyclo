@@ -1,0 +1,4 @@
+../Core/Src/main.c:22:5:main	1
+../Core/Src/main.c:51:6:SenderTask_1	2
+../Core/Src/main.c:71:6:SenderTask_2	2
+../Core/Src/main.c:91:6:RecieverTask	2

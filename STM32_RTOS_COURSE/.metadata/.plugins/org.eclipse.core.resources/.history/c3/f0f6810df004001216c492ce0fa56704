@@ -1,0 +1,30 @@
+
+#include "main.h"
+#include "FreeRTOS.h"
+
+#include "uart.h"
+
+#include <stdio.h>
+
+int main(void)
+{
+	uart_rx_tx_init();
+	yearQueue = xQueueCreate(5, sizeof(uint32_t));
+	xTaskCreate(SenderTask,
+				"Sender Task",
+				100,
+				NULL,
+				1,
+				&sender_handle);
+
+	xTaskCreate(RecieverTask,
+				"Reciever Task",
+				100,
+				NULL,
+				1,
+				&reciever_handle);
+
+	vTaskStartScheduler();
+
+}
+

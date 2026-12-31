@@ -1,0 +1,41 @@
+
+#include <stm32f446xx.h>
+
+#define UART_CLK_EN				(1U<<17)
+#define GPIO_A_CLOCK_ENABLE 	(1U<<0)
+
+int main(void)
+{
+	while(1)
+	{
+
+	}
+
+    return 0;
+}
+
+void uart_tx_init(USART_TypeDef *USARTTX)
+{
+	/*************Configuring uart gpio pin ***************/
+
+	//Enable clock to GPIOA
+	RCC->AHB1LPENR |= GPIO_A_CLOCK_ENABLE;
+
+	//Set PA2 mode to Alternate function mode
+	GPIOA->MODER |= (1U<<5);
+	GPIOA->MODER &= ~(1U<<4);
+
+	//Set PA2 Alternate function type
+	GPIOA->AFR[0] &= ~(1U<<11);
+	GPIOA->AFR[0] |=  (7U<<8);
+
+	/***************** Configure UART module ************/
+	//Enable clock access
+	RCC->APB1LPENR |= UART_CLK_EN;
+
+	//set uart baudrate
+
+	//set transfer direction
+
+	//enable uart
+}

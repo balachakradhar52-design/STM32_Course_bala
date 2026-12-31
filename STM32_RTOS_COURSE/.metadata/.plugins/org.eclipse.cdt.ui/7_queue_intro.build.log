@@ -1,0 +1,25 @@
+12:25:29 **** Incremental Build of configuration Debug for project 7_queue_intro ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc "../Core/Src/uart.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/uart.d" -MT"Core/Src/uart.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/uart.o"
+../Core/Src/main.c: In function 'RecieverTask':
+../Core/Src/main.c:73:52: warning: format '%d' expects argument of type 'int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+   73 |                         printf("Value recieved is %d \n\r", value_recieved);
+      |                                                   ~^        ~~~~~~~~~~~~~~
+      |                                                    |        |
+      |                                                    int      uint32_t {aka long unsigned int}
+      |                                                   %ld
+arm-none-eabi-gcc -o "7_queue_intro.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\STM32_course\STM32_RTOS_COURSE\7_queue_intro\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="7_queue_intro.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 7_queue_intro.elf
+ 
+arm-none-eabi-size  7_queue_intro.elf 
+arm-none-eabi-objdump -h -S 7_queue_intro.elf  > "7_queue_intro.list"
+   text	   data	    bss	    dec	    hex	filename
+  17032	    100	  20764	  37896	   9408	7_queue_intro.elf
+Finished building: default.size.stdout
+ 
+Finished building: 7_queue_intro.list
+ 
+
+12:25:32 Build Finished. 0 errors, 1 warnings. (took 2s.307ms)
+

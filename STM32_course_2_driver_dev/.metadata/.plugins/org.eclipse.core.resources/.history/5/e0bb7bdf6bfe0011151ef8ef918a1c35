@@ -1,0 +1,23 @@
+/*
+ * adc.c
+ *
+ *  Created on: Dec 23, 2026
+ *      Author: balac
+ */
+#include <stm32f446xx.h>
+
+#define ADC3_RCC_EN				(1U<<10)
+#define GPIOF_RCC_EN			(1U<<5)
+
+void adc3_init(void)
+{
+	/******** Configure ADC GPIO pin **********/
+	/*Enable clock access to GPIOF*/
+	RCC->AHB1ENR |= GPIOF_RCC_EN;
+
+	//Set GPIOF pin 6 as analog mode
+	GPIOF->MODER |= (3U<<12);
+
+
+
+}

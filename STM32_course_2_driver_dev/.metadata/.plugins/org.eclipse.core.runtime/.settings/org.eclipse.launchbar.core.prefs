@@ -1,0 +1,16 @@
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/arch=x86_64
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/name=Local
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/os=win32
+configDescList=org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:_0_led_toggle_addr,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:_1_led_toggle_struct_addr,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:12_timer_module,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:13_gpio_input_interrupt,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:11_systick_timer_delay,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:2_gpio_output,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:3_gpio_input,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:4_uart_driver,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:5_uart_driver_send_sentences,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:6_uart_driver_modular,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:7_uart_driver_rx_tx,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:8_adc,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:9_adc_continous_conversion,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:14_systick_timer_interrupt
+eclipse.preferences.version=1
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:11_systick_timer_delay/activeLaunchMode=run
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:11_systick_timer_delay/activeLaunchTarget=null\:---
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:13_gpio_input_interrupt/activeLaunchMode=debug
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:14_systick_timer_interrupt/activeLaunchMode=debug
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:2_gpio_output/activeLaunchMode=run
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:2_gpio_output/activeLaunchTarget=null\:---
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:7_uart_driver_rx_tx/activeLaunchMode=debug
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:8_adc/activeLaunchMode=debug
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:9_adc_continous_conversion/activeLaunchMode=run
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:_0_led_toggle_addr/activeLaunchMode=run
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:_0_led_toggle_addr/activeLaunchTarget=null\:---

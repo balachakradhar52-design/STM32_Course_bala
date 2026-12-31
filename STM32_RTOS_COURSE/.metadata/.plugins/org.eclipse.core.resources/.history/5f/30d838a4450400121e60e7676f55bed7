@@ -1,0 +1,13 @@
+/*
+ * gpio_input.h
+ *
+ *  Created on: Dec 30, 2026
+ *      Author: balac
+ */
+
+#ifndef INC_GPIO_INPUT_H_
+#define INC_GPIO_INPUT_H_
+
+
+
+#endif /* INC_GPIO_INPUT_H_ */

@@ -1,0 +1,105 @@
+17:29:43 **** Incremental Build of configuration Debug for project 13_uart_input_handling_with_interrupts ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'RecieverTask':
+../Core/Src/main.c:69:52: warning: format '%d' expects argument of type 'int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+   69 |                         printf("Value recieved is %d \r\n", value_recieved);
+      |                                                   ~^        ~~~~~~~~~~~~~~
+      |                                                    |        |
+      |                                                    int      uint32_t {aka long unsigned int}
+      |                                                   %ld
+arm-none-eabi-gcc -o "13_uart_input_handling_with_interrupts.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\STM32_course\STM32_RTOS_COURSE\13_uart_input_handling_with_interrupts\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="13_uart_input_handling_with_interrupts.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 13_uart_input_handling_with_interrupts.elf
+ 
+arm-none-eabi-size  13_uart_input_handling_with_interrupts.elf 
+arm-none-eabi-objdump -h -S 13_uart_input_handling_with_interrupts.elf  > "13_uart_input_handling_with_interrupts.list"
+   text	   data	    bss	    dec	    hex	filename
+  17072	    100	  20756	  37928	   9428	13_uart_input_handling_with_interrupts.elf
+Finished building: default.size.stdout
+ 
+Finished building: 13_uart_input_handling_with_interrupts.list
+ 
+17:30:04 **** Incremental Build of configuration Debug for project 13_uart_input_handling_with_interrupts ****
+make -j8 all 
+arm-none-eabi-size  13_uart_input_handling_with_interrupts.elf 
+   text	   data	    bss	    dec	    hex	filename
+  17072	    100	  20756	  37928	   9428	13_uart_input_handling_with_interrupts.elf
+Finished building: default.size.stdout
+ 
+17:32:28 **** Incremental Build of configuration Debug for project 13_uart_input_handling_with_interrupts ****
+make -j8 all 
+arm-none-eabi-size  13_uart_input_handling_with_interrupts.elf 
+   text	   data	    bss	    dec	    hex	filename
+  17072	    100	  20756	  37928	   9428	13_uart_input_handling_with_interrupts.elf
+Finished building: default.size.stdout
+ 
+17:34:21 **** Incremental Build of configuration Debug for project 13_uart_input_handling_with_interrupts ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'RecieverTask':
+../Core/Src/main.c:73:52: warning: format '%d' expects argument of type 'int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+   73 |                         printf("Value recieved is %d \r\n", value_recieved);
+      |                                                   ~^        ~~~~~~~~~~~~~~
+      |                                                    |        |
+      |                                                    int      uint32_t {aka long unsigned int}
+      |                                                   %ld
+arm-none-eabi-gcc -o "13_uart_input_handling_with_interrupts.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\STM32_course\STM32_RTOS_COURSE\13_uart_input_handling_with_interrupts\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="13_uart_input_handling_with_interrupts.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 13_uart_input_handling_with_interrupts.elf
+ 
+arm-none-eabi-size  13_uart_input_handling_with_interrupts.elf 
+arm-none-eabi-objdump -h -S 13_uart_input_handling_with_interrupts.elf  > "13_uart_input_handling_with_interrupts.list"
+   text	   data	    bss	    dec	    hex	filename
+  17116	    100	  20756	  37972	   9454	13_uart_input_handling_with_interrupts.elf
+Finished building: default.size.stdout
+ 
+Finished building: 13_uart_input_handling_with_interrupts.list
+ 
+17:38:30 **** Incremental Build of configuration Debug for project 13_uart_input_handling_with_interrupts ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'RecieverTask':
+../Core/Src/main.c:74:52: warning: format '%d' expects argument of type 'int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+   74 |                         printf("Value recieved is %d \r\n", value_recieved);
+      |                                                   ~^        ~~~~~~~~~~~~~~
+      |                                                    |        |
+      |                                                    int      uint32_t {aka long unsigned int}
+      |                                                   %ld
+arm-none-eabi-gcc -o "13_uart_input_handling_with_interrupts.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\STM32_course\STM32_RTOS_COURSE\13_uart_input_handling_with_interrupts\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="13_uart_input_handling_with_interrupts.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 13_uart_input_handling_with_interrupts.elf
+ 
+arm-none-eabi-size  13_uart_input_handling_with_interrupts.elf 
+arm-none-eabi-objdump -h -S 13_uart_input_handling_with_interrupts.elf  > "13_uart_input_handling_with_interrupts.list"
+   text	   data	    bss	    dec	    hex	filename
+  17116	    100	  20756	  37972	   9454	13_uart_input_handling_with_interrupts.elf
+Finished building: default.size.stdout
+ 
+Finished building: 13_uart_input_handling_with_interrupts.list
+ 
+17:50:24 **** Incremental Build of configuration Debug for project 13_uart_input_handling_with_interrupts ****
+make -j8 all 
+arm-none-eabi-size  13_uart_input_handling_with_interrupts.elf 
+   text	   data	    bss	    dec	    hex	filename
+  17116	    100	  20756	  37972	   9454	13_uart_input_handling_with_interrupts.elf
+Finished building: default.size.stdout
+ 
+17:54:05 **** Incremental Build of configuration Debug for project 13_uart_input_handling_with_interrupts ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'RecieverTask':
+../Core/Src/main.c:76:52: warning: format '%d' expects argument of type 'int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+   76 |                         printf("Value recieved is %d \r\n", value_recieved);
+      |                                                   ~^        ~~~~~~~~~~~~~~
+      |                                                    |        |
+      |                                                    int      uint32_t {aka long unsigned int}
+      |                                                   %ld
+arm-none-eabi-gcc -o "13_uart_input_handling_with_interrupts.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\STM32_course\STM32_RTOS_COURSE\13_uart_input_handling_with_interrupts\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="13_uart_input_handling_with_interrupts.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 13_uart_input_handling_with_interrupts.elf
+ 
+arm-none-eabi-size  13_uart_input_handling_with_interrupts.elf 
+arm-none-eabi-objdump -h -S 13_uart_input_handling_with_interrupts.elf  > "13_uart_input_handling_with_interrupts.list"
+   text	   data	    bss	    dec	    hex	filename
+  17132	    100	  20756	  37988	   9464	13_uart_input_handling_with_interrupts.elf
+Finished building: default.size.stdout
+ 
+Finished building: 13_uart_input_handling_with_interrupts.list
+ 

@@ -1,0 +1,2 @@
+../Core/Src/gpio_input.c:9:6:gpio_input_button_init	1
+../Core/Src/gpio_input.c:24:10:check_button_pressed_and_control_led	2

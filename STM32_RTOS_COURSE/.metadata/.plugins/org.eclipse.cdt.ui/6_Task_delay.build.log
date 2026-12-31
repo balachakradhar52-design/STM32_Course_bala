@@ -1,0 +1,26 @@
+12:47:31 **** Incremental Build of configuration Debug for project 6_Task_delay ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:43:19: warning: 'write_sentence' accessing 30 bytes in a region of size 8 [-Wstringop-overflow=]
+   43 |                   write_sentence("Main \n\r");
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:43:19: note: referencing argument 1 of type 'char[30]'
+In file included from ../Core/Src/main.c:6:
+../Core/Inc/uart.h:15:6: note: in a call to function 'write_sentence'
+   15 | void write_sentence(char sentence[30]);
+      |      ^~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "6_Task_delay.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\STM32_course\STM32_RTOS_COURSE\6_Task_delay\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="6_Task_delay.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 6_Task_delay.elf
+ 
+arm-none-eabi-size  6_Task_delay.elf 
+arm-none-eabi-objdump -h -S 6_Task_delay.elf  > "6_Task_delay.list"
+   text	   data	    bss	    dec	    hex	filename
+  12688	     12	  20412	  33112	   8158	6_Task_delay.elf
+Finished building: default.size.stdout
+ 
+Finished building: 6_Task_delay.list
+ 
+
+12:47:32 Build Finished. 0 errors, 1 warnings. (took 1s.604ms)
+
